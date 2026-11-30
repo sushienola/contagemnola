@@ -960,9 +960,6 @@ const setores = [
     icon: "🍸",
     bebidas: true,
     cats: [
-      { cat: "VINHO TINTO", doses: true, items: [
-        {cod:"5889",name:"NATURA VARIETAL MERLOT",unid:""}
-      ]},
       { cat: "VINHO SOBREMESA", doses: true, items: [
         {cod:"5443",name:"PORTO QUINTA CARVALHAS TAWNY LT",unid:""}
       ]},
@@ -991,35 +988,29 @@ const setores = [
         {cod:"5726",name:"ABSOLUT CITRON LT",unid:""}
       ]},
       { cat: "BEBIDAS - VINHOS TINTO", doses: true, items: [
-        {cod:"4851",name:"HEY MALBEC",unid:""},
-        {cod:"7992",name:"CHIANTI GHIBELLO",unid:""},
-        {cod:"5587",name:"HUMBERTO CANALE DENARIO MALBEC TINTO LT",unid:""},
-        {cod:"5468",name:"VINHO TINTO SECO COZINHA LT",unid:""},
-        {cod:"5451",name:"SANGIOVESE CAPARZO LT",unid:""},
         {cod:"5404",name:"CARMENERE NATURE LT",unid:""},
-        {cod:"5414",name:"CRUZ ALTA MALBEC LT",unid:""},
-        {cod:"5745",name:"VINHO TINTO MEDEIROS ARES LT",unid:""},
         {cod:"5545",name:"PINOT NOIR ESCORIHUELA GASCON 2022 LT",unid:""},
+        {cod:"5451",name:"SANGIOVESE CAPARZO LT",unid:""},
         {cod:"1784",name:"AFRICAN HERITAGE CABERNET SAUV",unid:""},
-        {cod:"5600",name:"VINHO TINTO PRIMITIVO BURDIZZO LT",unid:""},
-        {cod:"98741",name:"VINHO HACIENDA MONTECORTO LT LT",unid:""}
+        {cod:"7992",name:"CHIANTI GHIBELLO",unid:""},
+        {cod:"98741",name:"VINHO HACIENDA MONTECORTO LT LT",unid:""},
+        {cod:"",name:"THIS IS NOT ANOTHER LOVELY MALBEC",unid:""},
+        {cod:"5468",name:"VINHO TINTO SECO COZINHA LT",unid:""}
       ]},
       { cat: "BEBIDAS - VINHOS ROSE", doses: true, items: [
-        {cod:"5574",name:"BIZARRA EXTRAVAGANZA NARANJA LT",unid:""},
-        {cod:"5610",name:"VINHO ARESTI ESTATE SELECTION CHARDONAY LT",unid:""},
-        {cod:"5541",name:"VINHO ARESTI ESTATE SAUV BLANC GF",unid:""},
-        {cod:"84845",name:"KLEINKLOOF GF",unid:""},
         {cod:"5571",name:"ROSELINE PROVENCE LT",unid:""},
-       ]},
+        {cod:"",name:"AUGUSTINE ROSE",unid:""}
+      ]},
       { cat: "BEBIDAS - VINHOS BRANCO", doses: true, items: [
-        {cod:"4588",name:"HUMBERTO CANALE BRANCO",unid:""},
-        {cod:"5466",name:"VINHO BRANCO COZINHA LT",unid:""},
-        {cod:"5741",name:"DON ABEL QUERO QUERO CHARDONNAY 750ML",unid:""},
-        {cod:"5617",name:"VINHO BRANCO COUNTRY WINE LT",unid:""},
-        {cod:"17778",name:"DE MARTINO GF",unid:""},
-        {cod:"5408",name:"CHARDONNAY SANTA ALEGRA",unid:""},
-        {cod:"5685",name:"CHABLIS DOMAINE RACE LT",unid:""},
         {cod:"5707",name:"VINHO BRANCO JOAO PIRES 750ML",unid:""},
+        {cod:"5741",name:"DON ABEL QUERO QUERO CHARDONNAY 750ML",unid:""},
+        {cod:"4588",name:"HUMBERTO CANALE BRANCO",unid:""},
+        {cod:"",name:"VILLA SAN MARTINO PINOT GRIGIO",unid:""},
+        {cod:"",name:"CHARDONNAY HARAS DE PIRQUE",unid:""},
+        {cod:"5574",name:"BIZARRA EXTRAVAGANZA NARANJA LT",unid:""},
+        {cod:"",name:"CHATEAU PEYROULEY BLANC",unid:""},
+        {cod:"5466",name:"VINHO BRANCO COZINHA LT",unid:""},
+        {cod:"5617",name:"VINHO BRANCO COUNTRY WINE LT",unid:""}
       ]},
       { cat: "BEBIDAS - SAKES", doses: true, items: [
         {cod:"5454",name:"SAQUE MIRIN LT COZINHA",unid:""},
@@ -1071,9 +1062,9 @@ const setores = [
         {cod:"5430",name:"MARTINI DRY LT",unid:""}
       ]},
       { cat: "BEBIDAS - CHAMPAGNE  ESPUMANTE", doses: true, items: [
-        {cod:"5416",name:"ESPUMANTE PARA DRINK",unid:""},
-        {cod:"5601",name:"ESPUMANTE JOLIE ROSE GF",unid:""},
         {cod:"55452",name:"BEVITTO BRUT BRANCO",unid:""},
+        {cod:"5601",name:"ESPUMANTE JOLIE ROSE GF",unid:""},
+        {cod:"5416",name:"ESPUMANTE PARA DRINK",unid:""}
       ]},
       { cat: "BEBIDAS - CERVEJAS", items: [
         {cod:"5753",name:"CERVEJA HEINEKEN ZERO UN",unid:""},
@@ -1120,9 +1111,6 @@ const setores = [
     icon: "🍷",
     bebidas: true,
     cats: [
-      { cat: "VINHO TINTO", items: [
-        {cod:"5889",name:"NATURA VARIETAL MERLOT",unid:""}
-      ]},
       { cat: "VINHO SOBREMESA", items: [
         {cod:"5443",name:"PORTO QUINTA CARVALHAS TAWNY LT",unid:""}
       ]},
@@ -1148,28 +1136,29 @@ const setores = [
         {cod:"5456",name:"VODKA SMIRNOFF LT",unid:""},
         ]},
       { cat: "BEBIDAS - VINHOS TINTO", items: [
-        {cod:"5468",name:"VINHO TINTO SECO COZINHA LT",unid:""},
-        {cod:"5451",name:"SANGIOVESE CAPARZO LT",unid:""},
         {cod:"5404",name:"CARMENERE NATURE LT",unid:""},
-        {cod:"5414",name:"CRUZ ALTA MALBEC LT",unid:""},
         {cod:"5545",name:"PINOT NOIR ESCORIHUELA GASCON 2022 LT",unid:""},
+        {cod:"5451",name:"SANGIOVESE CAPARZO LT",unid:""},
         {cod:"1784",name:"AFRICAN HERITAGE CABERNET SAUV",unid:""},
-        ]},
+        {cod:"7992",name:"CHIANTI GHIBELLO",unid:""},
+        {cod:"98741",name:"VINHO HACIENDA MONTECORTO LT LT",unid:""},
+        {cod:"",name:"THIS IS NOT ANOTHER LOVELY MALBEC",unid:""},
+        {cod:"5468",name:"VINHO TINTO SECO COZINHA LT",unid:""}
+      ]},
       { cat: "BEBIDAS - VINHOS ROSE", items: [
-        {cod:"5574",name:"BIZARRA EXTRAVAGANZA NARANJA LT",unid:""},
-        {cod:"5610",name:"VINHO ARESTI ESTATE SELECTION CHARDONAY LT",unid:""},
-        {cod:"84845",name:"KLEINKLOOF GF",unid:""},
         {cod:"5571",name:"ROSELINE PROVENCE LT",unid:""},
-        ]},
+        {cod:"",name:"AUGUSTINE ROSE",unid:""}
+      ]},
       { cat: "BEBIDAS - VINHOS BRANCO", items: [
-        {cod:"4588",name:"HUMBERTO CANALE BRANCO",unid:""},
-        {cod:"5466",name:"VINHO BRANCO COZINHA LT",unid:""},
-        {cod:"5741",name:"DON ABEL QUERO QUERO CHARDONNAY 750ML",unid:""},
-        {cod:"5617",name:"VINHO BRANCO COUNTRY WINE LT",unid:""},
-        {cod:"17778",name:"DE MARTINO GF",unid:""},
-        {cod:"5408",name:"CHARDONNAY SANTA ALEGRA",unid:""},
-        {cod:"5685",name:"CHABLIS DOMAINE RACE LT",unid:""},
         {cod:"5707",name:"VINHO BRANCO JOAO PIRES 750ML",unid:""},
+        {cod:"5741",name:"DON ABEL QUERO QUERO CHARDONNAY 750ML",unid:""},
+        {cod:"4588",name:"HUMBERTO CANALE BRANCO",unid:""},
+        {cod:"",name:"VILLA SAN MARTINO PINOT GRIGIO",unid:""},
+        {cod:"",name:"CHARDONNAY HARAS DE PIRQUE",unid:""},
+        {cod:"5574",name:"BIZARRA EXTRAVAGANZA NARANJA LT",unid:""},
+        {cod:"",name:"CHATEAU PEYROULEY BLANC",unid:""},
+        {cod:"5466",name:"VINHO BRANCO COZINHA LT",unid:""},
+        {cod:"5617",name:"VINHO BRANCO COUNTRY WINE LT",unid:""}
       ]},
       { cat: "BEBIDAS - SAKES", items: [
         {cod:"5454",name:"SAQUE MIRIN LT COZINHA",unid:""},
@@ -1221,9 +1210,9 @@ const setores = [
         {cod:"5430",name:"MARTINI DRY LT",unid:""}
       ]},
       { cat: "BEBIDAS - CHAMPAGNE  ESPUMANTE", items: [
-        {cod:"5416",name:"ESPUMANTE PARA DRINK",unid:""},
-        {cod:"5601",name:"ESPUMANTE JOLIE ROSE GF",unid:""},
         {cod:"55452",name:"BEVITTO BRUT BRANCO",unid:""},
+        {cod:"5601",name:"ESPUMANTE JOLIE ROSE GF",unid:""},
+        {cod:"5416",name:"ESPUMANTE PARA DRINK",unid:""}
       ]},
       { cat: "BEBIDAS - CERVEJAS", items: [
         {cod:"5753",name:"CERVEJA HEINEKEN ZERO UN",unid:""},
